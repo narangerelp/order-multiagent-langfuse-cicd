@@ -40,7 +40,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: naraalkj/order-multiagent
+        image: naraalkj/order-multiagent:eda35c394b209422beb66129baaeca32086a9ef4
         imagePullPolicy: Always
 
         ports:
