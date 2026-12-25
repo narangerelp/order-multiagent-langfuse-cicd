@@ -10,9 +10,9 @@ def get_connection():
     return pymysql.connect(
         host=os.getenv("CUSTOMER_DB_HOST", "mysql.default.svc.cluster.local"),
         port=int(os.getenv("CUSTOMER_DB_PORT", "3306")),
-        user=os.getenv("CUSTOMER_DB_USER", "stud01"),
-        password=os.getenv("CUSTOMER_DB_PASSWORD", "stud01"),
-        database=os.getenv("CUSTOMER_DB_NAME", "stud01"),
+        user=os.getenv("CUSTOMER_DB_USER", "stud13"),
+        password=os.getenv("CUSTOMER_DB_PASSWORD", "stud13"),
+        database=os.getenv("CUSTOMER_DB_NAME", "stud13"),
         charset="utf8mb4",
         cursorclass=pymysql.cursors.DictCursor
     )
